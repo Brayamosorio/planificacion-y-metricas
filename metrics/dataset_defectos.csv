@@ -1,0 +1,21 @@
+fecha,id_defecto,severidad,estado,descripcion
+2025-10-01,DEF-001,Alta,Abierto,Contraseña no cumple requisitos mínimos
+2025-10-01,DEF-002,Alta,Cerrado,Token JWT no se genera correctamente
+2025-10-02,DEF-003,Media,Abierto,Mensaje de error no descriptivo
+2025-10-03,DEF-004,Alta,Abierto,Resultados incorrectos por zona horaria
+2025-10-03,DEF-005,Media,Cerrado,Filtros no se aplican correctamente
+2025-10-04,DEF-006,Media,Abierto,No valida fechas pasadas
+2025-10-05,DEF-007,Alta,Abierto,Conflicto de disponibilidad
+2025-10-06,DEF-008,Alta,Abierto,Race condition en reservas simultáneas
+2025-10-07,DEF-009,Media,Cerrado,Estado de reserva inconsistente
+2025-10-08,DEF-010,Alta,Abierto,Monto calculado incorrectamente
+2025-10-09,DEF-011,Alta,Cerrado,No se revierte estado de reserva
+2025-10-10,DEF-012,Media,Abierto,No incluye impuestos en cálculo
+2025-10-11,DEF-013,Alta,Abierto,No considera check-out en validación
+2025-10-12,DEF-014,Alta,Cerrado,Bloqueo no se libera correctamente
+2025-10-13,DEF-015,Media,Abierto,Token no expira según configuración
+2025-10-14,DEF-016,Media,Cerrado,Renovación permite tokens expirados
+2025-10-15,DEF-017,Alta,Abierto,No aplica descuentos correctamente
+2025-10-16,DEF-018,Media,Cerrado,Redondeo incorrecto de decimales
+2025-10-17,DEF-019,Media,Abierto,No actualiza disponibilidad
+2025-10-18,DEF-020,Alta,Cerrado,Permite cancelación fuera de término

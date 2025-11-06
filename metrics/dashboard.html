@@ -1,0 +1,46 @@
+
+        <html>
+        <head>
+            <title>Dashboard de Métricas de Testing</title>
+            <style>
+                body { font-family: Arial, sans-serif; margin: 20px; }
+                .container { max-width: 1200px; margin: 0 auto; }
+                .metric { padding: 20px; margin: 10px; background-color: #f5f5f5; border-radius: 5px; }
+                .charts { display: flex; justify-content: space-between; margin-top: 20px; }
+                .chart { width: 48%; }
+                .status-good { color: green; }
+                .status-bad { color: red; }
+            </style>
+        </head>
+        <body>
+            <div class="container">
+                <h1>Dashboard de Métricas de Testing</h1>
+                
+                <div class="metric">
+                    <h2>Métricas Principales</h2>
+                    <p>Cobertura de Código: <span class="status-good">
+                        85.0%</span></p>
+                    <p>Total Defectos: 12</p>
+                    <p>Defectos Críticos: 6</p>
+                </div>
+                
+                <div class="charts">
+                    <div class="chart">
+                        <h2>Tendencia de Defectos</h2>
+                        <img src="tendencia.png" width="100%">
+                    </div>
+                    <div class="chart">
+                        <h2>Distribución de Severidad</h2>
+                        <img src="severidad.png" width="100%">
+                    </div>
+                </div>
+                
+                <div class="metric">
+                    <h2>Estado General</h2>
+                    <p>Estado: <span class="status-bad">
+                        NO_APROBADO</span></p>
+                </div>
+            </div>
+        </body>
+        </html>
+        

@@ -1,0 +1,21 @@
+Requisito,ID Requisito,Caso de Prueba,ID Caso de Prueba,Defecto Potencial,ID Defecto,Estado,Severidad
+"Autenticación de usuarios",REQ-001,"Registro de usuario exitoso",TC-001,"Contraseña no cumple requisitos mínimos",DEF-001,Abierto,Alta
+"Autenticación de usuarios",REQ-001,"Login con credenciales válidas",TC-002,"Token JWT no se genera correctamente",DEF-002,Cerrado,Alta
+"Autenticación de usuarios",REQ-001,"Login con credenciales inválidas",TC-003,"Mensaje de error no descriptivo",DEF-003,Abierto,Media
+"Búsqueda de habitaciones",REQ-002,"Búsqueda por fechas disponibles",TC-004,"Resultados incorrectos por zona horaria",DEF-004,Abierto,Alta
+"Búsqueda de habitaciones",REQ-002,"Filtrado por tipo de habitación",TC-005,"Filtros no se aplican correctamente",DEF-005,Cerrado,Media
+"Búsqueda de habitaciones",REQ-002,"Búsqueda con fechas inválidas",TC-006,"No valida fechas pasadas",DEF-006,Abierto,Media
+"Proceso de reserva",REQ-003,"Crear reserva válida",TC-007,"Conflicto de disponibilidad",DEF-007,Abierto,Alta
+"Proceso de reserva",REQ-003,"Validar disponibilidad",TC-008,"Race condition en reservas simultáneas",DEF-008,Abierto,Alta
+"Proceso de reserva",REQ-003,"Cancelar reserva",TC-009,"Estado de reserva inconsistente",DEF-009,Cerrado,Media
+"Procesamiento de pagos",REQ-004,"Pago exitoso",TC-010,"Monto calculado incorrectamente",DEF-010,Abierto,Alta
+"Procesamiento de pagos",REQ-004,"Pago fallido",TC-011,"No se revierte estado de reserva",DEF-011,Cerrado,Alta
+"Procesamiento de pagos",REQ-004,"Validar monto total",TC-012,"No incluye impuestos en cálculo",DEF-012,Abierto,Media
+"Validación de disponibilidad",REQ-005,"Verificar conflictos de fechas",TC-013,"No considera check-out en validación",DEF-013,Abierto,Alta
+"Validación de disponibilidad",REQ-005,"Bloqueo temporal de habitación",TC-014,"Bloqueo no se libera correctamente",DEF-014,Cerrado,Alta
+"Gestión de sesiones",REQ-006,"Expiración de sesión",TC-015,"Token no expira según configuración",DEF-015,Abierto,Media
+"Gestión de sesiones",REQ-006,"Renovación de token",TC-016,"Renovación permite tokens expirados",DEF-016,Cerrado,Media
+"Cálculo de precios",REQ-007,"Calcular precio total",TC-017,"No aplica descuentos correctamente",DEF-017,Abierto,Alta
+"Cálculo de precios",REQ-007,"Aplicar descuentos",TC-018,"Redondeo incorrecto de decimales",DEF-018,Cerrado,Media
+"Cancelación de reservas",REQ-008,"Cancelar dentro del plazo",TC-019,"No actualiza disponibilidad",DEF-019,Abierto,Media
+"Cancelación de reservas",REQ-008,"Cancelar fuera de plazo",TC-020,"Permite cancelación fuera de término",DEF-020,Cerrado,Alta

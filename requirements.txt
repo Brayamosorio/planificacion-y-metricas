@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+pandas
+matplotlib
+pytest
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+tabulate
+colorama
+python-pptx
+openpyxl
